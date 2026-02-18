@@ -1,0 +1,17 @@
+# SeaSimulatedTradingRobot/.gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+*.db
+*.sqlite3
+logs/
+.vscode/
+node_modules/
+dist/
+build/
+*.egg-info/
+.eggs/
+*.log
+.DS_Store
+Thumbs.db
